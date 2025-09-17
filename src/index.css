@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+
+@layer base {
+  @theme {
+    /* Fonts */
+    --font-bebas: "Bebas Neue", sans-serif;
+    --font-oswald: "Oswald", sans-serif;
+    --font-poppins: "Poppins", sans-serif;
+    --font-montserrat: "Montserrat", sans-serif;
+    --font-anton: "Anton", sans-serif;
+    --font-roboto: "Roboto", sans-serif;
+    --font-lato: "Lato", sans-serif;
+    --font-open-sans: "Open Sans", sans-serif;
+    --font-rubik: "Rubik", sans-serif;
+    --default-font-family: var(--font-montserrat);
+
+    /* Colors */
+    --color-background: #fff8f8;
+    --color-primary: #ffc501;
+    --color-secondary: #0057a3;
+    --color-accent: #ff6b6b;
+    --color-success: #28a745;
+    --color-warning: #ffc107;
+    --color-danger: #dc3545;
+    --color-info: #17a2b8;
+    --color-light: #f8f9fa;
+    --color-dark: #343a40;
+    --color-muted: #6c757d;
+  }
+}
